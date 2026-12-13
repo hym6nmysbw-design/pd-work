@@ -71,8 +71,8 @@ fi
 echo "Disabling network time..."
 sudo systemsetup -setusingnetworktime off >/dev/null 2>&1
 
-# Correct user plist path (root)
-PLIST="/var/root/Library/Preferences/com.parallels.desktop.plist"
+# Correct user plist path (App Store container)
+PLIST="/Users/mac/Library/Containers/com.parallels.desktop.appstore/Data/Library/Preferences/com.parallels.desktop.plist"
 
 echo "Extracting started_at..."
 
